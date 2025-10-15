@@ -1,0 +1,80 @@
+body{
+    
+    background-image: url('../assets/image/background.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+}
+.d1{
+    background-color: #ffffff;
+    width: 500px;
+    margin: auto;
+}
+.community span{
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ffffff;
+}
+header{
+    margin: 20px;
+    background-color: #333333;
+    padding: 20px;
+    color: #ffffff;
+    text-align: center;
+    letter-spacing: 10px;
+}
+header h1{
+    font-size: 20px;
+    margin: 10px 80px;
+    padding: 10px;
+    border: 2px solid #ffffff;
+}
+header h2{
+    font-size: 15px;
+}
+aside{
+    text-align: right;
+    background-color: #d1ddd3;
+    flex: 1;
+    margin: 30px 10px;
+    padding: 10px;
+}
+
+aside span{
+    
+    color: #828282;
+    text-align:right ;
+    right: 10px;
+    display: block;
+    font-size: 10px;
+    margin: 5px;
+}
+aside p{
+    font-weight: 600;
+    margin-top: 20px;
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+.EXPERTISE span {
+    letter-spacing: 2px;
+}
+.CONTACT span{
+    padding: 2px;
+
+}
+main {
+    display: flex;
+}
+.content{
+    flex: 2;
+    margin: 20px 10px;
+}
+.Titles{
+    font-weight: 600;
+    letter-spacing: 5px;
+    font-size: 15px;
+}
+.details{
+    color: #828282;
+    line-height: 20px;
+    font-size: 12px;
+}
